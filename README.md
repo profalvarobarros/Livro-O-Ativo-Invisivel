@@ -21,6 +21,7 @@ A resposta está no conhecimento — o ativo que não aparece no balanço, que e
 
 É uma leitura essencial para **CEOs, CDOs, CFOs, CIOs e líderes de transformação digital** que querem tratar o conhecimento como um ativo estratégico, e não como subproduto operacional.
 
+![alt text](capa_pura_500.png)
 ---
 
 ## 📚 Estrutura da obra
